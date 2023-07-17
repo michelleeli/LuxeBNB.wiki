@@ -1,0 +1,79 @@
+{
+  entities: {
+    users: {
+      1: {
+        id: 1,
+        username: besthost1,
+        email: "besthost1@gmail.com",
+      },
+      2: {
+        id: 2,
+        username: michelle,
+        email: "michelle@gmail.com",
+      },
+      3: {
+        id: 3,
+        username: demouser,
+        email: "demouser@gmail.com",
+      }
+    },
+    listings: {
+      1: {
+        id: 1,
+        title: "New York City Penthouse",
+        description: "Beautiful penthouse located in the center of Manhattan - Live like royalty while you overlook the city skyline!",
+        city: "New York",
+        state: "New York",
+        numBedroom: 2,
+        numBath: 2,
+        numBed: 2,
+        max_guests: 4,
+        price: 900,
+        host_id: 1,
+      },
+      2: {
+        id: 2,
+        title: "Luxury 5 bedroom in New Jersey",
+        description: "The house is very spacious & bright. The best view of NYC skyscrapers are few steps from the apartment. Just a 20 minute commute from NYC",
+        city: "New Bergen",
+        state: "New Jersey",
+        numBedroom: 5,
+        numBath: 3,
+        numBed: 6,
+        maxGuests: 12,
+        price: 712,
+        host_id: 2,
+      },
+    },
+    reservations: {
+      3: {
+        id: 1,
+        userId: 3,
+        listingId: 1,
+        checkIn: 2023-10-22,
+        checkOut: 2023-10-26,
+        numGuests: 3,
+      },
+    },
+    reviews: {
+      1: {
+        id: 1,
+        userId: 3,
+        listingId: 1,
+        review: "Amazing stay! Host was very helpful with quick replies. Beautiful home, hope to stay again. ",
+        rating: 5,
+      },
+    }
+  },
+  ui: {
+    loading: true/false,
+    modal: true/false,
+  },
+  errors: {
+    login: ["Incorrect email or password"],
+    reviewForm: ["Must fill out all required fields"]
+  },
+  session: {
+    currentUserId: 3
+  }
+}

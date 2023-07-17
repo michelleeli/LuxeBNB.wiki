@@ -56,8 +56,8 @@ column name | data type | detail
 `created_at` | datetime | not null
 `update_at` | datetime | not null
 
-* index on user_id
-* index on listing_id
+* index on `user_id`
+* index on `listing_id`
 * `belongs_to user`
 * `belongs_to listing`
 

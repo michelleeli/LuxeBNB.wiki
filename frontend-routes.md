@@ -2,21 +2,25 @@
 
 * `/`
   * `Splash`
+  * `SearchComponent`
+  * `ListingIndex`
+    * `ListingIndexItem`
 * `/login`
   * `SessionForm`
 * `/signup`
   * `SessionForm`
-* `/feed`
-  * `ListingIndex`
-    *`ListingIndexItem`
 * `/users/:userId`
   * `ReservationIndex`
-    *`ReservationIndexItem`
+    * `ReservationIndexItem`
 * `/listings/new`
   * `ListingForm`
 * `/listings/:listingId`
   * `ListingShow`
-* `/listings/:listingId/edit`
-  * `ListingForm`
+  * `ReservationForm`
+  * `Map`
+  * `ReviewIndex`
+    * `ReviewForm`
+* `/reservation/:reservationId/edit`
+  * `ReservationForm`
 
 

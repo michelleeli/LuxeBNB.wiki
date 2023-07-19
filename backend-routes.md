@@ -20,7 +20,7 @@
 ### `reservations`
 * `GET /api/reservations` - returns current user's reservations
 * `GET /api/reservations/:id` - returns reservation
-* `POST /api/listings/` - create a reservation
+* `POST /api/reservations/` - create a reservation
 * `PATCH /api/reservations/:id` - edit a reservation
 * `DELETE /api/reservations/:id` - remove a reservation
 

@@ -16,9 +16,6 @@
 ### `listings` 
 * `GET /api/listings` - returns relevant listings (filtered by data/params)
 * `GET /api/listings/:id` - returns listing
-* `POST /api/listings` - creates a listing
-* `PATCH /api/listings/:id` - edit a listing
-* `DELETE /api/listings/:id` - remove a listing
 
 ### `reservations`
 * `GET /api/reservations` - returns current user's reservations

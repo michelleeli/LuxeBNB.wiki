@@ -7,6 +7,7 @@
 ### `users`
 * `GET /api/users` - returns the user information
 * `POST /api/users` - sign up
+* `GET /api/reservations` - returns user's reservations
 
 ### `session`
 * `GET /api/session` - restore session
@@ -18,7 +19,6 @@
 * `GET /api/listings/:id` - returns listing
 
 ### `reservations`
-* `GET /api/reservations` - returns current user's reservations
 * `GET /api/reservations/:id` - returns reservation
 * `POST /api/reservations/` - create a reservation
 * `PATCH /api/reservations/:id` - edit a reservation

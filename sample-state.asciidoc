@@ -28,9 +28,9 @@
         numBedroom: 2,
         numBath: 2,
         numBed: 2,
-        max_guests: 4,
+        maxGuests: 4,
         price: 900,
-        host_id: 1,
+        hostId: 1,
       },
       2: {
         id: 2,
@@ -43,7 +43,7 @@
         numBed: 6,
         maxGuests: 12,
         price: 712,
-        host_id: 2,
+        hostId: 2,
       },
     },
     reservations: {
